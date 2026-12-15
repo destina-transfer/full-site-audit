@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+audit/
+*.skill
+.DS_Store
